@@ -1,4 +1,4 @@
-# Arduino-ESP32 Zigbee Color Dimmable Board for Modern Forms Elysia Sconce
+# Zigbee Color Dimmable Board for Modern Forms Elysia Sconce
 
 The Modern Forms Elysia wall sconce is beautiful, but it not color temperature controlable and produces a flickering effect when driven with noisy a A/C input voltage.  Thus, this project was started to create a board which will rectify both of those shortcomings.
 
@@ -11,7 +11,7 @@ If that sounds useful to you, it would be a modest effort to adopt the code and 
 This is designed around the following bill-of-materials:
 
 | Hardware | Quantity | Cost (USD, 2026) |
-| ESP32-C6 | 1 | $3 |
+| Arduino ESP32-C6 | 1 | $3 |
 
 ### Manufacturing the board
 
