@@ -25,9 +25,9 @@ TODO
 
 TODO
 
-### Setting up Arduino IDE
+### Setting up Arduino CLI
 
-To build this, the simplest approach is to use the arduino-cli project.  These directions assume you have familiarity with linux, and can interpret vague guidance like this:
+To build this project the simplest approach is to use arduino-cli.  These directions assume you have familiarity with Linux and can interpret vague guidance like this:
 
 ```
 mkdir -p ~/code/
